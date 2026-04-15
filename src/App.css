@@ -1,0 +1,83 @@
+body{
+  background: linear-gradient(to right, purple, pink);
+  font-family: Arial, sans-serif;
+}
+
+.container{
+  width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input{
+  padding: 10px;
+  width: 55%;
+  border-radius: 5px;
+  border: 1px solid gray;
+
+}
+
+button{
+  padding: 10px;
+  border:none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:active{
+  transform: scale(0.95);
+}
+
+.add-btn{
+  background: purple;
+  color: white;
+}
+
+.delete-btn{
+  background:red;
+  color: white;
+}
+
+.clear-btn{
+  background: red;
+  color: white;
+}
+
+button:hover{
+  background: #ddd;
+}
+
+
+li{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 10px;
+  margin-left: -40px;
+  background: #f3f3f3;
+  border-radius: 5px;
+  transition:all 0.2s ease;
+}
+
+li:hover {
+  background: #f0f0f0;
+  transform: scale(1.01);
+}
+
+.done{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.input-group{
+  display: flex;
+  gap:10px;
+  margin-bottom: 10px;
+}
+
+h1{
+  text-align: center;
+}
