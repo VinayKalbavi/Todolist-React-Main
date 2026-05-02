@@ -1,4 +1,4 @@
-function TodoInput({task, setTask, addTask, setTasks, inputRef}) {
+function TodoInput({task, setTask, addTask, setTasks, inputRef, adding}) {
   return (
     <div className='input-group'>
             <input 
@@ -10,7 +10,7 @@ function TodoInput({task, setTask, addTask, setTasks, inputRef}) {
               if(e.key === "Enter") addTask();
             }}
             type="text" placeholder="Enter your work"/>
-            <button className="add-btn" onClick={addTask} disabled={!task.trim()}>Add Todo</button>
+            <button className="add-btn" onClick={addTask} disabled={adding}>{adding ? "Adding..." : "Add"}</button>
             <button className='clear-btn' onClick={() => setTasks([])}>Clear all tasks</button>
           </div>
   );
